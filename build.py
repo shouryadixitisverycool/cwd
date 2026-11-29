@@ -29,7 +29,7 @@ TITLES = {
     'DnA/dna-endsem-question-map.pdf': 'End-sem question map',
     'DnA/phase4_eval_prep.pdf': 'Phase 4 evaluation prep',
     'DnA/sql-guide.pdf': 'SQL guide',
-    'History/endsem-study-guide.html': 'End-sem study guide (Annales to Subaltern Studies)',
+    'History/endsem-study-guide.html': 'Endsem study guide',
     'History/quiz2_prep.pdf': 'Quiz 2 prep',
     'History/quiz2_model_answers.pdf': 'Quiz 2 model answers',
     'PnS/alternative_source_list.pdf': 'Alternative source list',
