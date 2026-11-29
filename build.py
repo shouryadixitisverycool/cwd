@@ -30,6 +30,8 @@ TITLES = {
     'DnA/phase4_eval_prep.pdf': 'Phase 4 evaluation prep',
     'DnA/sql-guide.pdf': 'SQL guide',
     'History/endsem-study-guide.html': 'Endsem study guide',
+    'History/endsem-practice-pack.pdf': 'End-sem practice pack (PYQs, keyword trees & model answers)',
+    'History/HS0.202-endsem-2025-pyq.pdf': '2025 End-sem exam paper (PYQ)',
     'History/quiz2_prep.pdf': 'Quiz 2 prep',
     'History/quiz2_model_answers.pdf': 'Quiz 2 model answers',
     'PnS/alternative_source_list.pdf': 'Alternative source list',
